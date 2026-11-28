@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: docs
+  # Render in this order: cleaning creates the data that analysis uses,
+  # and analysis saves the charts that the homepage inserts.
+  render:
+    - data_cleaning.qmd
+    - data_analysis.qmd
+    - index.qmd
+    - about.qmd
+  resources:
+    - "picture/**"
+
+website:
+  title: "Passenger Traffic Patterns Before and After the Opening of the Huanggang Port"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: data_cleaning.qmd
+        text: Data Cleaning
+      - href: data_analysis.qmd
+        text: Data Analysis
+      - href: about.qmd
+        text: About Me
+  page-footer:
+    left: "Daily figure of passenger traffic(Hong Kong Immigration Department)"
+    right: "Built with [Quarto](https://quarto.org/) and R"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    df-print: paged
+    code-copy: true
+    code-overflow: wrap
+    fig-align: center
+
+execute:
+  warning: false
+  message: false
+
+editor: source

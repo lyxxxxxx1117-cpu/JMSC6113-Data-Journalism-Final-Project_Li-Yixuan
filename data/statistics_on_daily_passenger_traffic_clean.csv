@@ -1,0 +1,721 @@
+date,control_point,direction,hk_residents,mainland_visitors,other_visitors,total,crossing,period
+2026-09-12,Lo Wu,Arrival,93853,19902,901,114656,Lo Wu,Before
+2026-09-12,Lo Wu,Departure,126276,24236,908,151420,Lo Wu,Before
+2026-09-12,Lok Ma Chau Spur Line,Arrival,70784,33618,628,105030,Lok Ma Chau Spur Line,Before
+2026-09-12,Lok Ma Chau Spur Line,Departure,99049,29935,617,129601,Lok Ma Chau Spur Line,Before
+2026-09-12,Heung Yuen Wai,Arrival,40066,9713,207,49986,Heung Yuen Wai,Before
+2026-09-12,Heung Yuen Wai,Departure,51306,6735,270,58311,Heung Yuen Wai,Before
+2026-09-12,Lok Ma Chau,Arrival,18401,5060,582,24043,Lok Ma Chau / Huanggang,Before
+2026-09-12,Lok Ma Chau,Departure,19631,7115,598,27344,Lok Ma Chau / Huanggang,Before
+2026-09-12,Man Kam To,Arrival,2511,1176,12,3699,Man Kam To,Before
+2026-09-12,Man Kam To,Departure,3427,885,15,4327,Man Kam To,Before
+2026-09-12,Shenzhen Bay,Arrival,57038,25916,2156,85110,Shenzhen Bay,Before
+2026-09-12,Shenzhen Bay,Departure,79801,24019,1555,105375,Shenzhen Bay,Before
+2026-09-13,Lo Wu,Arrival,126740,15747,802,143289,Lo Wu,Before
+2026-09-13,Lo Wu,Departure,84987,19608,795,105390,Lo Wu,Before
+2026-09-13,Lok Ma Chau Spur Line,Arrival,94503,23530,564,118597,Lok Ma Chau Spur Line,Before
+2026-09-13,Lok Ma Chau Spur Line,Departure,66180,22802,523,89505,Lok Ma Chau Spur Line,Before
+2026-09-13,Heung Yuen Wai,Arrival,54454,8905,340,63699,Heung Yuen Wai,Before
+2026-09-13,Heung Yuen Wai,Departure,38679,7163,296,46138,Heung Yuen Wai,Before
+2026-09-13,Lok Ma Chau,Arrival,26659,4789,467,31915,Lok Ma Chau / Huanggang,Before
+2026-09-13,Lok Ma Chau,Departure,13820,6133,691,20644,Lok Ma Chau / Huanggang,Before
+2026-09-13,Man Kam To,Arrival,3221,868,17,4106,Man Kam To,Before
+2026-09-13,Man Kam To,Departure,2185,662,5,2852,Man Kam To,Before
+2026-09-13,Shenzhen Bay,Arrival,93283,18134,1579,112996,Shenzhen Bay,Before
+2026-09-13,Shenzhen Bay,Departure,52331,19421,1970,73722,Shenzhen Bay,Before
+2026-09-14,Lo Wu,Arrival,85484,13435,803,99722,Lo Wu,Before
+2026-09-14,Lo Wu,Departure,78700,14570,871,94141,Lo Wu,Before
+2026-09-14,Lok Ma Chau Spur Line,Arrival,64240,16855,477,81572,Lok Ma Chau Spur Line,Before
+2026-09-14,Lok Ma Chau Spur Line,Departure,60130,14513,501,75144,Lok Ma Chau Spur Line,Before
+2026-09-14,Heung Yuen Wai,Arrival,35790,6721,357,42868,Heung Yuen Wai,Before
+2026-09-14,Heung Yuen Wai,Departure,33925,4323,642,38890,Heung Yuen Wai,Before
+2026-09-14,Lok Ma Chau,Arrival,16037,5051,560,21648,Lok Ma Chau / Huanggang,Before
+2026-09-14,Lok Ma Chau,Departure,11704,4992,815,17511,Lok Ma Chau / Huanggang,Before
+2026-09-14,Man Kam To,Arrival,3661,787,33,4481,Man Kam To,Before
+2026-09-14,Man Kam To,Departure,3005,589,23,3617,Man Kam To,Before
+2026-09-14,Shenzhen Bay,Arrival,48919,14663,1359,64941,Shenzhen Bay,Before
+2026-09-14,Shenzhen Bay,Departure,43733,12765,1847,58345,Shenzhen Bay,Before
+2026-09-15,Lo Wu,Arrival,78210,13370,816,92396,Lo Wu,Before
+2026-09-15,Lo Wu,Departure,78986,15138,835,94959,Lo Wu,Before
+2026-09-15,Lok Ma Chau Spur Line,Arrival,59150,16103,429,75682,Lok Ma Chau Spur Line,Before
+2026-09-15,Lok Ma Chau Spur Line,Departure,60775,14871,436,76082,Lok Ma Chau Spur Line,Before
+2026-09-15,Heung Yuen Wai,Arrival,34168,6359,237,40764,Heung Yuen Wai,Before
+2026-09-15,Heung Yuen Wai,Departure,34480,4424,279,39183,Heung Yuen Wai,Before
+2026-09-15,Lok Ma Chau,Arrival,12248,4801,499,17548,Lok Ma Chau / Huanggang,Before
+2026-09-15,Lok Ma Chau,Departure,12012,5019,591,17622,Lok Ma Chau / Huanggang,Before
+2026-09-15,Man Kam To,Arrival,3659,803,20,4482,Man Kam To,Before
+2026-09-15,Man Kam To,Departure,3266,638,11,3915,Man Kam To,Before
+2026-09-15,Shenzhen Bay,Arrival,43605,15138,1521,60264,Shenzhen Bay,Before
+2026-09-15,Shenzhen Bay,Departure,43499,12936,1664,58099,Shenzhen Bay,Before
+2026-09-16,Lo Wu,Arrival,78650,14003,807,93460,Lo Wu,Before
+2026-09-16,Lo Wu,Departure,79090,16621,811,96522,Lo Wu,Before
+2026-09-16,Lok Ma Chau Spur Line,Arrival,60265,16814,514,77593,Lok Ma Chau Spur Line,Before
+2026-09-16,Lok Ma Chau Spur Line,Departure,61846,15794,450,78090,Lok Ma Chau Spur Line,Before
+2026-09-16,Heung Yuen Wai,Arrival,34597,7426,213,42236,Heung Yuen Wai,Before
+2026-09-16,Heung Yuen Wai,Departure,34639,4855,375,39869,Heung Yuen Wai,Before
+2026-09-16,Lok Ma Chau,Arrival,13024,5665,530,19219,Lok Ma Chau / Huanggang,Before
+2026-09-16,Lok Ma Chau,Departure,12548,5614,592,18754,Lok Ma Chau / Huanggang,Before
+2026-09-16,Man Kam To,Arrival,3683,755,65,4503,Man Kam To,Before
+2026-09-16,Man Kam To,Departure,3377,578,12,3967,Man Kam To,Before
+2026-09-16,Shenzhen Bay,Arrival,43961,14009,1419,59389,Shenzhen Bay,Before
+2026-09-16,Shenzhen Bay,Departure,43696,13626,1491,58813,Shenzhen Bay,Before
+2026-09-17,Lo Wu,Arrival,79720,14471,848,95039,Lo Wu,Before
+2026-09-17,Lo Wu,Departure,80065,16869,864,97798,Lo Wu,Before
+2026-09-17,Lok Ma Chau Spur Line,Arrival,60378,16925,465,77768,Lok Ma Chau Spur Line,Before
+2026-09-17,Lok Ma Chau Spur Line,Departure,62514,15977,454,78945,Lok Ma Chau Spur Line,Before
+2026-09-17,Heung Yuen Wai,Arrival,34856,6837,414,42107,Heung Yuen Wai,Before
+2026-09-17,Heung Yuen Wai,Departure,35703,5124,427,41254,Heung Yuen Wai,Before
+2026-09-17,Lok Ma Chau,Arrival,12956,4542,458,17956,Lok Ma Chau / Huanggang,Before
+2026-09-17,Lok Ma Chau,Departure,12304,4335,572,17211,Lok Ma Chau / Huanggang,Before
+2026-09-17,Man Kam To,Arrival,3733,802,18,4553,Man Kam To,Before
+2026-09-17,Man Kam To,Departure,3410,638,17,4065,Man Kam To,Before
+2026-09-17,Shenzhen Bay,Arrival,44847,14377,1722,60946,Shenzhen Bay,Before
+2026-09-17,Shenzhen Bay,Departure,45082,13777,1574,60433,Shenzhen Bay,Before
+2026-09-18,Lo Wu,Arrival,79813,15286,1004,96103,Lo Wu,Before
+2026-09-18,Lo Wu,Departure,100224,19744,1160,121128,Lo Wu,Before
+2026-09-18,Lok Ma Chau Spur Line,Arrival,61517,19143,587,81247,Lok Ma Chau Spur Line,Before
+2026-09-18,Lok Ma Chau Spur Line,Departure,79215,19309,556,99080,Lok Ma Chau Spur Line,Before
+2026-09-18,Heung Yuen Wai,Arrival,34943,7409,290,42642,Heung Yuen Wai,Before
+2026-09-18,Heung Yuen Wai,Departure,41895,5890,497,48282,Heung Yuen Wai,Before
+2026-09-18,Lok Ma Chau,Arrival,13630,4592,710,18932,Lok Ma Chau / Huanggang,Before
+2026-09-18,Lok Ma Chau,Departure,15571,5099,585,21255,Lok Ma Chau / Huanggang,Before
+2026-09-18,Man Kam To,Arrival,3729,879,15,4623,Man Kam To,Before
+2026-09-18,Man Kam To,Departure,3814,778,7,4599,Man Kam To,Before
+2026-09-18,Shenzhen Bay,Arrival,46464,15912,2041,64417,Shenzhen Bay,Before
+2026-09-18,Shenzhen Bay,Departure,63217,15946,1567,80730,Shenzhen Bay,Before
+2026-09-19,Lo Wu,Arrival,94481,18831,1073,114385,Lo Wu,Before
+2026-09-19,Lo Wu,Departure,126186,23696,1206,151088,Lo Wu,Before
+2026-09-19,Lok Ma Chau Spur Line,Arrival,70505,30104,711,101320,Lok Ma Chau Spur Line,Before
+2026-09-19,Lok Ma Chau Spur Line,Departure,96717,27883,633,125233,Lok Ma Chau Spur Line,Before
+2026-09-19,Heung Yuen Wai,Arrival,40031,9428,417,49876,Heung Yuen Wai,Before
+2026-09-19,Heung Yuen Wai,Departure,51740,7045,232,59017,Heung Yuen Wai,Before
+2026-09-19,Lok Ma Chau,Arrival,18347,6337,584,25268,Lok Ma Chau / Huanggang,Before
+2026-09-19,Lok Ma Chau,Departure,20135,7404,635,28174,Lok Ma Chau / Huanggang,Before
+2026-09-19,Man Kam To,Arrival,2655,1037,14,3706,Man Kam To,Before
+2026-09-19,Man Kam To,Departure,3448,826,3,4277,Man Kam To,Before
+2026-09-19,Shenzhen Bay,Arrival,57961,24030,1942,83933,Shenzhen Bay,Before
+2026-09-19,Shenzhen Bay,Departure,79137,24650,1686,105473,Shenzhen Bay,Before
+2026-09-20,Lo Wu,Arrival,126885,14559,988,142432,Lo Wu,Before
+2026-09-20,Lo Wu,Departure,87460,16682,945,105087,Lo Wu,Before
+2026-09-20,Lok Ma Chau Spur Line,Arrival,96305,19619,639,116563,Lok Ma Chau Spur Line,Before
+2026-09-20,Lok Ma Chau Spur Line,Departure,68739,17544,515,86798,Lok Ma Chau Spur Line,Before
+2026-09-20,Heung Yuen Wai,Arrival,55858,8274,392,64524,Heung Yuen Wai,Before
+2026-09-20,Heung Yuen Wai,Departure,40930,5032,416,46378,Heung Yuen Wai,Before
+2026-09-20,Lok Ma Chau,Arrival,27687,6603,597,34887,Lok Ma Chau / Huanggang,Before
+2026-09-20,Lok Ma Chau,Departure,14521,6995,723,22239,Lok Ma Chau / Huanggang,Before
+2026-09-20,Man Kam To,Arrival,3383,888,14,4285,Man Kam To,Before
+2026-09-20,Man Kam To,Departure,2229,570,11,2810,Man Kam To,Before
+2026-09-20,Shenzhen Bay,Arrival,92642,15659,1443,109744,Shenzhen Bay,Before
+2026-09-20,Shenzhen Bay,Departure,54058,15121,1806,70985,Shenzhen Bay,Before
+2026-09-21,Lo Wu,Arrival,86507,14125,916,101548,Lo Wu,Before
+2026-09-21,Lo Wu,Departure,80338,15629,899,96866,Lo Wu,Before
+2026-09-21,Lok Ma Chau Spur Line,Arrival,65759,18570,471,84800,Lok Ma Chau Spur Line,Before
+2026-09-21,Lok Ma Chau Spur Line,Departure,61952,15921,472,78345,Lok Ma Chau Spur Line,Before
+2026-09-21,Heung Yuen Wai,Arrival,37115,6556,186,43857,Heung Yuen Wai,Before
+2026-09-21,Heung Yuen Wai,Departure,35648,4791,246,40685,Heung Yuen Wai,Before
+2026-09-21,Lok Ma Chau,Arrival,15936,5187,495,21618,Lok Ma Chau / Huanggang,Before
+2026-09-21,Lok Ma Chau,Departure,12330,4950,579,17859,Lok Ma Chau / Huanggang,Before
+2026-09-21,Man Kam To,Arrival,3994,853,10,4857,Man Kam To,Before
+2026-09-21,Man Kam To,Departure,3362,612,13,3987,Man Kam To,Before
+2026-09-21,Shenzhen Bay,Arrival,50170,15753,1559,67482,Shenzhen Bay,Before
+2026-09-21,Shenzhen Bay,Departure,45672,13298,1564,60534,Shenzhen Bay,Before
+2026-09-22,Lo Wu,Arrival,78363,12575,874,91812,Lo Wu,Before
+2026-09-22,Lo Wu,Departure,80047,14792,809,95648,Lo Wu,Before
+2026-09-22,Lok Ma Chau Spur Line,Arrival,60842,17118,486,78446,Lok Ma Chau Spur Line,Before
+2026-09-22,Lok Ma Chau Spur Line,Departure,61807,16158,477,78442,Lok Ma Chau Spur Line,Before
+2026-09-22,Heung Yuen Wai,Arrival,35022,5765,228,41015,Heung Yuen Wai,Before
+2026-09-22,Heung Yuen Wai,Departure,35483,4420,200,40103,Heung Yuen Wai,Before
+2026-09-22,Lok Ma Chau,Arrival,12937,4176,542,17655,Lok Ma Chau / Huanggang,Before
+2026-09-22,Lok Ma Chau,Departure,12312,4679,474,17465,Lok Ma Chau / Huanggang,Before
+2026-09-22,Man Kam To,Arrival,3691,830,25,4546,Man Kam To,Before
+2026-09-22,Man Kam To,Departure,3383,650,9,4042,Man Kam To,Before
+2026-09-22,Shenzhen Bay,Arrival,45285,14985,1565,61835,Shenzhen Bay,Before
+2026-09-22,Shenzhen Bay,Departure,45293,13818,1346,60457,Shenzhen Bay,Before
+2026-09-23,Lo Wu,Arrival,78515,12825,910,92250,Lo Wu,Before
+2026-09-23,Lo Wu,Departure,82107,14807,787,97701,Lo Wu,Before
+2026-09-23,Lok Ma Chau Spur Line,Arrival,60727,17043,553,78323,Lok Ma Chau Spur Line,Before
+2026-09-23,Lok Ma Chau Spur Line,Departure,62708,16550,378,79636,Lok Ma Chau Spur Line,Before
+2026-09-23,Heung Yuen Wai,Arrival,36099,5818,297,42214,Heung Yuen Wai,Before
+2026-09-23,Heung Yuen Wai,Departure,36269,4325,181,40775,Heung Yuen Wai,Before
+2026-09-23,Lok Ma Chau,Arrival,13299,4448,636,18383,Lok Ma Chau / Huanggang,Before
+2026-09-23,Lok Ma Chau,Departure,12551,5085,473,18109,Lok Ma Chau / Huanggang,Before
+2026-09-23,Man Kam To,Arrival,3770,856,26,4652,Man Kam To,Before
+2026-09-23,Man Kam To,Departure,3393,683,9,4085,Man Kam To,Before
+2026-09-23,Shenzhen Bay,Arrival,45212,15784,2177,63173,Shenzhen Bay,Before
+2026-09-23,Shenzhen Bay,Departure,46473,13988,1422,61883,Shenzhen Bay,Before
+2026-09-24,Lo Wu,Arrival,76163,12840,878,89881,Lo Wu,Before
+2026-09-24,Lo Wu,Departure,88596,14528,772,103896,Lo Wu,Before
+2026-09-24,Lok Ma Chau Spur Line,Arrival,59891,17881,548,78320,Lok Ma Chau Spur Line,Before
+2026-09-24,Lok Ma Chau Spur Line,Departure,65074,15463,395,80932,Lok Ma Chau Spur Line,Before
+2026-09-24,Heung Yuen Wai,Arrival,35492,5825,447,41764,Heung Yuen Wai,Before
+2026-09-24,Heung Yuen Wai,Departure,38110,4238,255,42603,Heung Yuen Wai,Before
+2026-09-24,Lok Ma Chau,Arrival,13515,6908,1015,21438,Lok Ma Chau / Huanggang,Before
+2026-09-24,Lok Ma Chau,Departure,12870,4240,471,17581,Lok Ma Chau / Huanggang,Before
+2026-09-24,Man Kam To,Arrival,3748,776,22,4546,Man Kam To,Before
+2026-09-24,Man Kam To,Departure,3531,536,10,4077,Man Kam To,Before
+2026-09-24,Shenzhen Bay,Arrival,46538,21291,2664,70493,Shenzhen Bay,Before
+2026-09-24,Shenzhen Bay,Departure,51288,12042,1386,64716,Shenzhen Bay,Before
+2026-09-25,Lo Wu,Arrival,58175,21641,918,80734,Lo Wu,Before
+2026-09-25,Lo Wu,Departure,116206,27988,1018,145212,Lo Wu,Before
+2026-09-25,Lok Ma Chau Spur Line,Arrival,46978,36138,652,83768,Lok Ma Chau Spur Line,Before
+2026-09-25,Lok Ma Chau Spur Line,Departure,87121,31569,607,119297,Lok Ma Chau Spur Line,Before
+2026-09-25,Heung Yuen Wai,Arrival,24759,10080,287,35126,Heung Yuen Wai,Before
+2026-09-25,Heung Yuen Wai,Departure,44427,6768,236,51431,Heung Yuen Wai,Before
+2026-09-25,Lok Ma Chau,Arrival,12574,10507,960,24041,Lok Ma Chau / Huanggang,Before
+2026-09-25,Lok Ma Chau,Departure,18393,6594,463,25450,Lok Ma Chau / Huanggang,Before
+2026-09-25,Man Kam To,Arrival,3247,959,18,4224,Man Kam To,Before
+2026-09-25,Man Kam To,Departure,4222,660,14,4896,Man Kam To,Before
+2026-09-25,Shenzhen Bay,Arrival,34659,31689,2510,68858,Shenzhen Bay,Before
+2026-09-25,Shenzhen Bay,Departure,74722,19702,1514,95938,Shenzhen Bay,Before
+2026-09-26,Lo Wu,Arrival,95768,20474,968,117210,Lo Wu,Before
+2026-09-26,Lo Wu,Departure,116997,30908,944,148849,Lo Wu,Before
+2026-09-26,Lok Ma Chau Spur Line,Arrival,71175,36715,590,108480,Lok Ma Chau Spur Line,Before
+2026-09-26,Lok Ma Chau Spur Line,Departure,94522,35877,561,130960,Lok Ma Chau Spur Line,Before
+2026-09-26,Heung Yuen Wai,Arrival,39480,10006,265,49751,Heung Yuen Wai,Before
+2026-09-26,Heung Yuen Wai,Departure,49223,7711,246,57180,Heung Yuen Wai,Before
+2026-09-26,Lok Ma Chau,Arrival,18421,5999,476,24896,Lok Ma Chau / Huanggang,Before
+2026-09-26,Lok Ma Chau,Departure,20207,6629,552,27388,Lok Ma Chau / Huanggang,Before
+2026-09-26,Man Kam To,Arrival,2272,984,15,3271,Man Kam To,Before
+2026-09-26,Man Kam To,Departure,2971,657,8,3636,Man Kam To,Before
+2026-09-26,Shenzhen Bay,Arrival,61914,27043,1678,90635,Shenzhen Bay,Before
+2026-09-26,Shenzhen Bay,Departure,81862,23233,1364,106459,Shenzhen Bay,Before
+2026-09-27,Lo Wu,Arrival,132114,14121,874,147109,Lo Wu,Before
+2026-09-27,Lo Wu,Departure,61935,17762,843,80540,Lo Wu,Before
+2026-09-27,Lok Ma Chau Spur Line,Arrival,95103,21687,579,117369,Lok Ma Chau Spur Line,Before
+2026-09-27,Lok Ma Chau Spur Line,Departure,49828,20896,472,71196,Lok Ma Chau Spur Line,Before
+2026-09-27,Heung Yuen Wai,Arrival,58694,7653,267,66614,Heung Yuen Wai,Before
+2026-09-27,Heung Yuen Wai,Departure,27771,5201,252,33224,Heung Yuen Wai,Before
+2026-09-27,Lok Ma Chau,Arrival,28915,5087,538,34540,Lok Ma Chau / Huanggang,Before
+2026-09-27,Lok Ma Chau,Departure,11344,4616,464,16424,Lok Ma Chau / Huanggang,Before
+2026-09-27,Man Kam To,Arrival,4021,807,10,4838,Man Kam To,Before
+2026-09-27,Man Kam To,Departure,1674,533,15,2222,Man Kam To,Before
+2026-09-27,Shenzhen Bay,Arrival,103552,18151,1802,123505,Shenzhen Bay,Before
+2026-09-27,Shenzhen Bay,Departure,38458,17943,1334,57735,Shenzhen Bay,Before
+2026-09-28,Lo Wu,Arrival,89923,14004,902,104829,Lo Wu,Before
+2026-09-28,Lo Wu,Departure,79109,14785,798,94692,Lo Wu,Before
+2026-09-28,Lok Ma Chau Spur Line,Arrival,68047,19228,508,87783,Lok Ma Chau Spur Line,Before
+2026-09-28,Lok Ma Chau Spur Line,Departure,61959,16070,472,78501,Lok Ma Chau Spur Line,Before
+2026-09-28,Heung Yuen Wai,Arrival,38166,6958,264,45388,Heung Yuen Wai,Before
+2026-09-28,Heung Yuen Wai,Departure,35160,4832,338,40330,Heung Yuen Wai,Before
+2026-09-28,Lok Ma Chau,Arrival,16091,5704,651,22446,Lok Ma Chau / Huanggang,Before
+2026-09-28,Lok Ma Chau,Departure,12312,4455,374,17141,Lok Ma Chau / Huanggang,Before
+2026-09-28,Man Kam To,Arrival,3780,783,15,4578,Man Kam To,Before
+2026-09-28,Man Kam To,Departure,3317,591,6,3914,Man Kam To,Before
+2026-09-28,Shenzhen Bay,Arrival,54457,17886,1900,74243,Shenzhen Bay,Before
+2026-09-28,Shenzhen Bay,Departure,45274,13104,1178,59556,Shenzhen Bay,Before
+2026-09-29,Lo Wu,Arrival,79706,12945,762,93413,Lo Wu,Before
+2026-09-29,Lo Wu,Departure,78253,14959,778,93990,Lo Wu,Before
+2026-09-29,Lok Ma Chau Spur Line,Arrival,61340,19278,548,81166,Lok Ma Chau Spur Line,Before
+2026-09-29,Lok Ma Chau Spur Line,Departure,61052,17010,439,78501,Lok Ma Chau Spur Line,Before
+2026-09-29,Heung Yuen Wai,Arrival,36261,6235,206,42702,Heung Yuen Wai,Before
+2026-09-29,Heung Yuen Wai,Departure,35976,4590,110,40676,Heung Yuen Wai,Before
+2026-09-29,Lok Ma Chau,Arrival,12994,6446,670,20110,Lok Ma Chau / Huanggang,Before
+2026-09-29,Lok Ma Chau,Departure,11816,3886,303,16005,Lok Ma Chau / Huanggang,Before
+2026-09-29,Man Kam To,Arrival,3757,768,14,4539,Man Kam To,Before
+2026-09-29,Man Kam To,Departure,3320,596,5,3921,Man Kam To,Before
+2026-09-29,Shenzhen Bay,Arrival,47810,20144,1956,69910,Shenzhen Bay,Before
+2026-09-29,Shenzhen Bay,Departure,44480,13679,1154,59313,Shenzhen Bay,Before
+2026-09-30,Lo Wu,Arrival,77553,16107,817,94477,Lo Wu,Before
+2026-09-30,Lo Wu,Departure,94834,16067,695,111596,Lo Wu,Before
+2026-09-30,Lok Ma Chau Spur Line,Arrival,58984,21301,570,80855,Lok Ma Chau Spur Line,Before
+2026-09-30,Lok Ma Chau Spur Line,Departure,69292,17189,360,86841,Lok Ma Chau Spur Line,Before
+2026-09-30,Heung Yuen Wai,Arrival,34139,7399,245,41783,Heung Yuen Wai,Before
+2026-09-30,Heung Yuen Wai,Departure,39436,4687,143,44266,Heung Yuen Wai,Before
+2026-09-30,Lok Ma Chau,Arrival,13549,8913,837,23299,Lok Ma Chau / Huanggang,Before
+2026-09-30,Lok Ma Chau,Departure,15000,4567,308,19875,Lok Ma Chau / Huanggang,Before
+2026-09-30,Man Kam To,Arrival,3679,878,12,4569,Man Kam To,Before
+2026-09-30,Man Kam To,Departure,3662,591,10,4263,Man Kam To,Before
+2026-09-30,Shenzhen Bay,Arrival,45818,25832,2102,73752,Shenzhen Bay,Before
+2026-09-30,Shenzhen Bay,Departure,50551,13071,938,64560,Shenzhen Bay,Before
+2026-10-01,Lo Wu,Arrival,67081,41970,796,109847,Lo Wu,Before
+2026-10-01,Lo Wu,Departure,60188,51906,771,112865,Lo Wu,Before
+2026-10-01,Lok Ma Chau Spur Line,Arrival,50014,64877,739,115630,Lok Ma Chau Spur Line,Before
+2026-10-01,Lok Ma Chau Spur Line,Departure,43977,41702,428,86107,Lok Ma Chau Spur Line,Before
+2026-10-01,Heung Yuen Wai,Arrival,28827,15326,190,44343,Heung Yuen Wai,Before
+2026-10-01,Heung Yuen Wai,Departure,26877,6721,104,33702,Heung Yuen Wai,Before
+2026-10-01,Lok Ma Chau,Arrival,16505,15821,767,33093,Lok Ma Chau / Huanggang,Before
+2026-10-01,Lok Ma Chau,Departure,11846,9621,390,21857,Lok Ma Chau / Huanggang,Before
+2026-10-01,Man Kam To,Arrival,2523,1679,21,4223,Man Kam To,Before
+2026-10-01,Man Kam To,Departure,1863,646,9,2518,Man Kam To,Before
+2026-10-01,Shenzhen Bay,Arrival,40319,46174,1870,88363,Shenzhen Bay,Before
+2026-10-01,Shenzhen Bay,Departure,33898,24185,903,58986,Shenzhen Bay,Before
+2026-10-02,Lo Wu,Arrival,64236,34273,802,99311,Lo Wu,Before
+2026-10-02,Lo Wu,Departure,77092,47222,924,125238,Lo Wu,Before
+2026-10-02,Lok Ma Chau Spur Line,Arrival,50241,51450,681,102372,Lok Ma Chau Spur Line,Before
+2026-10-02,Lok Ma Chau Spur Line,Departure,60086,47529,594,108209,Lok Ma Chau Spur Line,Before
+2026-10-02,Heung Yuen Wai,Arrival,27474,17230,212,44916,Heung Yuen Wai,Before
+2026-10-02,Heung Yuen Wai,Departure,31850,11335,280,43465,Heung Yuen Wai,Before
+2026-10-02,Lok Ma Chau,Arrival,12501,11396,536,24433,Lok Ma Chau / Huanggang,Before
+2026-10-02,Lok Ma Chau,Departure,12891,12666,479,26036,Lok Ma Chau / Huanggang,Before
+2026-10-02,Man Kam To,Arrival,3272,1425,17,4714,Man Kam To,Before
+2026-10-02,Man Kam To,Departure,3183,833,6,4022,Man Kam To,Before
+2026-10-02,Shenzhen Bay,Arrival,35565,37532,1514,74611,Shenzhen Bay,Before
+2026-10-02,Shenzhen Bay,Departure,45769,31109,1282,78160,Shenzhen Bay,Before
+2026-10-03,Lo Wu,Arrival,75165,33382,884,109431,Lo Wu,Before
+2026-10-03,Lo Wu,Departure,94591,45043,1071,140705,Lo Wu,Before
+2026-10-03,Lok Ma Chau Spur Line,Arrival,56062,48425,712,105199,Lok Ma Chau Spur Line,Before
+2026-10-03,Lok Ma Chau Spur Line,Departure,73326,44134,695,118155,Lok Ma Chau Spur Line,Before
+2026-10-03,Heung Yuen Wai,Arrival,32480,14342,205,47027,Heung Yuen Wai,Before
+2026-10-03,Heung Yuen Wai,Departure,39040,10363,197,49600,Heung Yuen Wai,Before
+2026-10-03,Lok Ma Chau,Arrival,14947,9038,404,24389,Lok Ma Chau / Huanggang,Before
+2026-10-03,Lok Ma Chau,Departure,15594,11043,473,27110,Lok Ma Chau / Huanggang,Before
+2026-10-03,Man Kam To,Arrival,2350,1381,17,3748,Man Kam To,Before
+2026-10-03,Man Kam To,Departure,2925,995,11,3931,Man Kam To,Before
+2026-10-03,Shenzhen Bay,Arrival,45043,33628,1254,79925,Shenzhen Bay,Before
+2026-10-03,Shenzhen Bay,Departure,57020,34052,1524,92596,Shenzhen Bay,Before
+2026-10-04,Lo Wu,Arrival,99974,30554,926,131454,Lo Wu,Before
+2026-10-04,Lo Wu,Departure,66242,41061,886,108189,Lo Wu,Before
+2026-10-04,Lok Ma Chau Spur Line,Arrival,71749,43565,635,115949,Lok Ma Chau Spur Line,Before
+2026-10-04,Lok Ma Chau Spur Line,Departure,50382,41831,613,92826,Lok Ma Chau Spur Line,Before
+2026-10-04,Heung Yuen Wai,Arrival,43087,12321,243,55651,Heung Yuen Wai,Before
+2026-10-04,Heung Yuen Wai,Departure,30557,9735,406,40698,Heung Yuen Wai,Before
+2026-10-04,Lok Ma Chau,Arrival,21881,7378,354,29613,Lok Ma Chau / Huanggang,Before
+2026-10-04,Lok Ma Chau,Departure,12250,10855,524,23629,Lok Ma Chau / Huanggang,Before
+2026-10-04,Man Kam To,Arrival,2932,1232,6,4170,Man Kam To,Before
+2026-10-04,Man Kam To,Departure,1831,752,10,2593,Man Kam To,Before
+2026-10-04,Shenzhen Bay,Arrival,70538,30911,1236,102685,Shenzhen Bay,Before
+2026-10-04,Shenzhen Bay,Departure,39183,33736,1485,74404,Shenzhen Bay,Before
+2026-10-05,Lo Wu,Arrival,78133,27997,950,107080,Lo Wu,Before
+2026-10-05,Lo Wu,Departure,71704,40438,1115,113257,Lo Wu,Before
+2026-10-05,Lok Ma Chau Spur Line,Arrival,58850,41656,596,101102,Lok Ma Chau Spur Line,Before
+2026-10-05,Lok Ma Chau Spur Line,Departure,55161,41455,658,97274,Lok Ma Chau Spur Line,Before
+2026-10-05,Heung Yuen Wai,Arrival,33160,10699,143,44002,Heung Yuen Wai,Before
+2026-10-05,Heung Yuen Wai,Departure,32016,9183,248,41447,Heung Yuen Wai,Before
+2026-10-05,Lok Ma Chau,Arrival,15075,6361,310,21746,Lok Ma Chau / Huanggang,Before
+2026-10-05,Lok Ma Chau,Departure,11747,12088,666,24501,Lok Ma Chau / Huanggang,Before
+2026-10-05,Man Kam To,Arrival,3824,1258,5,5087,Man Kam To,Before
+2026-10-05,Man Kam To,Departure,3222,852,14,4088,Man Kam To,Before
+2026-10-05,Shenzhen Bay,Arrival,42599,28617,1184,72400,Shenzhen Bay,Before
+2026-10-05,Shenzhen Bay,Departure,38915,40229,2057,81201,Shenzhen Bay,Before
+2026-10-06,Lo Wu,Arrival,72649,19604,744,92997,Lo Wu,Before
+2026-10-06,Lo Wu,Departure,72508,33171,956,106635,Lo Wu,Before
+2026-10-06,Lok Ma Chau Spur Line,Arrival,53536,30114,481,84131,Lok Ma Chau Spur Line,Before
+2026-10-06,Lok Ma Chau Spur Line,Departure,56781,36350,614,93745,Lok Ma Chau Spur Line,Before
+2026-10-06,Heung Yuen Wai,Arrival,32252,8020,270,40542,Heung Yuen Wai,Before
+2026-10-06,Heung Yuen Wai,Departure,32640,7894,205,40739,Heung Yuen Wai,Before
+2026-10-06,Lok Ma Chau,Arrival,12235,4154,249,16638,Lok Ma Chau / Huanggang,Before
+2026-10-06,Lok Ma Chau,Departure,12396,14589,797,27782,Lok Ma Chau / Huanggang,Before
+2026-10-06,Man Kam To,Arrival,3791,1159,6,4956,Man Kam To,Before
+2026-10-06,Man Kam To,Departure,3448,942,11,4401,Man Kam To,Before
+2026-10-06,Shenzhen Bay,Arrival,37717,21491,875,60083,Shenzhen Bay,Before
+2026-10-06,Shenzhen Bay,Departure,40647,44422,2215,87284,Shenzhen Bay,Before
+2026-10-07,Lo Wu,Arrival,72124,11281,634,84039,Lo Wu,Before
+2026-10-07,Lo Wu,Departure,74168,18694,843,93705,Lo Wu,Before
+2026-10-07,Lok Ma Chau Spur Line,Arrival,53418,17082,380,70880,Lok Ma Chau Spur Line,Before
+2026-10-07,Lok Ma Chau Spur Line,Departure,56653,22180,528,79361,Lok Ma Chau Spur Line,Before
+2026-10-07,Heung Yuen Wai,Arrival,32785,5234,126,38145,Heung Yuen Wai,Before
+2026-10-07,Heung Yuen Wai,Departure,33893,5768,218,39879,Heung Yuen Wai,Before
+2026-10-07,Lok Ma Chau,Arrival,11670,2699,218,14587,Lok Ma Chau / Huanggang,Before
+2026-10-07,Lok Ma Chau,Departure,12789,15335,1055,29179,Lok Ma Chau / Huanggang,Before
+2026-10-07,Man Kam To,Arrival,3778,795,15,4588,Man Kam To,Before
+2026-10-07,Man Kam To,Departure,3463,692,14,4169,Man Kam To,Before
+2026-10-07,Shenzhen Bay,Arrival,36208,12415,914,49537,Shenzhen Bay,Before
+2026-10-07,Shenzhen Bay,Departure,40574,35931,2607,79112,Shenzhen Bay,Before
+2026-10-08,Lo Wu,Arrival,79327,9955,594,89876,Lo Wu,Before
+2026-10-08,Lo Wu,Departure,81848,12258,791,94897,Lo Wu,Before
+2026-10-08,Lok Ma Chau Spur Line,Arrival,59993,13652,388,74033,Lok Ma Chau Spur Line,Before
+2026-10-08,Lok Ma Chau Spur Line,Departure,64345,14689,450,79484,Lok Ma Chau Spur Line,Before
+2026-10-08,Heung Yuen Wai,Arrival,36267,4983,142,41392,Heung Yuen Wai,Before
+2026-10-08,Heung Yuen Wai,Departure,37997,4422,217,42636,Heung Yuen Wai,Before
+2026-10-08,Lok Ma Chau,Arrival,12707,2740,285,15732,Lok Ma Chau / Huanggang,Before
+2026-10-08,Lok Ma Chau,Departure,13066,11194,1034,25294,Lok Ma Chau / Huanggang,Before
+2026-10-08,Man Kam To,Arrival,3791,624,10,4425,Man Kam To,Before
+2026-10-08,Man Kam To,Departure,3512,542,5,4059,Man Kam To,Before
+2026-10-08,Shenzhen Bay,Arrival,42886,10893,955,54734,Shenzhen Bay,Before
+2026-10-08,Shenzhen Bay,Departure,47060,21201,2123,70384,Shenzhen Bay,Before
+2026-10-09,Lo Wu,Arrival,78797,11182,745,90724,Lo Wu,Before
+2026-10-09,Lo Wu,Departure,96022,14211,862,111095,Lo Wu,Before
+2026-10-09,Lok Ma Chau Spur Line,Arrival,59738,15759,438,75935,Lok Ma Chau Spur Line,Before
+2026-10-09,Lok Ma Chau Spur Line,Departure,75658,17012,498,93168,Lok Ma Chau Spur Line,Before
+2026-10-09,Heung Yuen Wai,Arrival,36623,5762,163,42548,Heung Yuen Wai,Before
+2026-10-09,Heung Yuen Wai,Departure,43391,4808,412,48611,Heung Yuen Wai,Before
+2026-10-09,Lok Ma Chau,Arrival,13042,2959,306,16307,Lok Ma Chau / Huanggang,Before
+2026-10-09,Lok Ma Chau,Departure,15684,7548,873,24105,Lok Ma Chau / Huanggang,Before
+2026-10-09,Man Kam To,Arrival,3705,738,7,4450,Man Kam To,Before
+2026-10-09,Man Kam To,Departure,3757,651,9,4417,Man Kam To,Before
+2026-10-09,Shenzhen Bay,Arrival,44782,12112,1109,58003,Shenzhen Bay,Before
+2026-10-09,Shenzhen Bay,Departure,62161,17659,1820,81640,Shenzhen Bay,Before
+2026-10-10,Lo Wu,Arrival,91666,11944,790,104400,Lo Wu,Before
+2026-10-10,Lo Wu,Departure,122718,14048,1048,137814,Lo Wu,Before
+2026-10-10,Lok Ma Chau Spur Line,Arrival,69772,17537,553,87862,Lok Ma Chau Spur Line,Before
+2026-10-10,Lok Ma Chau Spur Line,Departure,97070,16669,607,114346,Lok Ma Chau Spur Line,Before
+2026-10-10,Heung Yuen Wai,Arrival,40501,6310,188,46999,Heung Yuen Wai,Before
+2026-10-10,Heung Yuen Wai,Departure,52075,4392,253,56720,Heung Yuen Wai,Before
+2026-10-10,Lok Ma Chau,Arrival,17844,3935,409,22188,Lok Ma Chau / Huanggang,Before
+2026-10-10,Lok Ma Chau,Departure,19625,5532,741,25898,Lok Ma Chau / Huanggang,Before
+2026-10-10,Man Kam To,Arrival,2666,638,12,3316,Man Kam To,Before
+2026-10-10,Man Kam To,Departure,4121,518,9,4648,Man Kam To,Before
+2026-10-10,Shenzhen Bay,Arrival,56944,17270,1303,75517,Shenzhen Bay,Before
+2026-10-10,Shenzhen Bay,Departure,80033,15030,1912,96975,Shenzhen Bay,Before
+2026-10-11,Lo Wu,Arrival,116549,14564,943,132056,Lo Wu,Before
+2026-10-11,Lo Wu,Departure,81478,17156,1091,99725,Lo Wu,Before
+2026-10-11,Lok Ma Chau Spur Line,Arrival,87715,22368,560,110643,Lok Ma Chau Spur Line,Before
+2026-10-11,Lok Ma Chau Spur Line,Departure,64113,20749,602,85464,Lok Ma Chau Spur Line,Before
+2026-10-11,Heung Yuen Wai,Arrival,53135,8573,277,61985,Heung Yuen Wai,Before
+2026-10-11,Heung Yuen Wai,Departure,38406,6312,522,45240,Heung Yuen Wai,Before
+2026-10-11,Lok Ma Chau,Arrival,25547,5749,577,31873,Lok Ma Chau / Huanggang,Before
+2026-10-11,Lok Ma Chau,Departure,14836,5732,982,21550,Lok Ma Chau / Huanggang,Before
+2026-10-11,Man Kam To,Arrival,3604,862,7,4473,Man Kam To,Before
+2026-10-11,Man Kam To,Departure,2364,627,19,3010,Man Kam To,Before
+2026-10-11,Shenzhen Bay,Arrival,85456,19179,1762,106397,Shenzhen Bay,Before
+2026-10-11,Shenzhen Bay,Departure,52599,19960,2606,75165,Shenzhen Bay,Before
+2026-10-13,Lo Wu,Arrival,76608,12129,860,89597,Lo Wu,After
+2026-10-13,Lo Wu,Departure,76444,14437,1167,92048,Lo Wu,After
+2026-10-13,Lok Ma Chau Spur Line,Arrival,54773,16625,479,71877,Lok Ma Chau Spur Line,After
+2026-10-13,Lok Ma Chau Spur Line,Departure,54354,15700,521,70575,Lok Ma Chau Spur Line,After
+2026-10-13,Heung Yuen Wai,Arrival,33630,8466,182,42278,Heung Yuen Wai,After
+2026-10-13,Heung Yuen Wai,Departure,32938,4819,358,38115,Heung Yuen Wai,After
+2026-10-13,Huanggang,Arrival,33374,6176,564,40114,Lok Ma Chau / Huanggang,After
+2026-10-13,Huanggang,Departure,35451,7066,1196,43713,Lok Ma Chau / Huanggang,After
+2026-10-13,Man Kam To,Arrival,3784,765,10,4559,Man Kam To,After
+2026-10-13,Man Kam To,Departure,3327,561,20,3908,Man Kam To,After
+2026-10-13,Shenzhen Bay,Arrival,43920,15200,1453,60573,Shenzhen Bay,After
+2026-10-13,Shenzhen Bay,Departure,44415,15034,3484,62933,Shenzhen Bay,After
+2026-10-14,Lo Wu,Arrival,75579,12010,913,88502,Lo Wu,After
+2026-10-14,Lo Wu,Departure,75577,14060,1281,90918,Lo Wu,After
+2026-10-14,Lok Ma Chau Spur Line,Arrival,53680,16557,478,70715,Lok Ma Chau Spur Line,After
+2026-10-14,Lok Ma Chau Spur Line,Departure,54640,15565,548,70753,Lok Ma Chau Spur Line,After
+2026-10-14,Heung Yuen Wai,Arrival,33848,8878,337,43063,Heung Yuen Wai,After
+2026-10-14,Heung Yuen Wai,Departure,33283,4622,588,38493,Heung Yuen Wai,After
+2026-10-14,Huanggang,Arrival,32480,5981,553,39014,Lok Ma Chau / Huanggang,After
+2026-10-14,Huanggang,Departure,34683,7982,1294,43959,Lok Ma Chau / Huanggang,After
+2026-10-14,Man Kam To,Arrival,3693,1665,19,5377,Man Kam To,After
+2026-10-14,Man Kam To,Departure,3280,609,14,3903,Man Kam To,After
+2026-10-14,Shenzhen Bay,Arrival,43288,13234,1735,58257,Shenzhen Bay,After
+2026-10-14,Shenzhen Bay,Departure,42896,17128,6663,66687,Shenzhen Bay,After
+2026-10-15,Lo Wu,Arrival,75625,11650,980,88255,Lo Wu,After
+2026-10-15,Lo Wu,Departure,77588,13980,1205,92773,Lo Wu,After
+2026-10-15,Lok Ma Chau Spur Line,Arrival,54637,16399,505,71541,Lok Ma Chau Spur Line,After
+2026-10-15,Lok Ma Chau Spur Line,Departure,56661,15277,573,72511,Lok Ma Chau Spur Line,After
+2026-10-15,Heung Yuen Wai,Arrival,33651,7285,395,41331,Heung Yuen Wai,After
+2026-10-15,Heung Yuen Wai,Departure,34534,4943,730,40207,Heung Yuen Wai,After
+2026-10-15,Huanggang,Arrival,33652,5532,684,39868,Lok Ma Chau / Huanggang,After
+2026-10-15,Huanggang,Departure,36150,6584,1145,43879,Lok Ma Chau / Huanggang,After
+2026-10-15,Man Kam To,Arrival,3760,985,18,4763,Man Kam To,After
+2026-10-15,Man Kam To,Departure,3399,607,10,4016,Man Kam To,After
+2026-10-15,Shenzhen Bay,Arrival,43170,12395,1881,57446,Shenzhen Bay,After
+2026-10-15,Shenzhen Bay,Departure,46255,13122,4287,63664,Shenzhen Bay,After
+2026-10-16,Lo Wu,Arrival,74730,12658,974,88362,Lo Wu,After
+2026-10-16,Lo Wu,Departure,103041,16764,1338,121143,Lo Wu,After
+2026-10-16,Lok Ma Chau Spur Line,Arrival,53009,17390,585,70984,Lok Ma Chau Spur Line,After
+2026-10-16,Lok Ma Chau Spur Line,Departure,75832,18621,649,95102,Lok Ma Chau Spur Line,After
+2026-10-16,Heung Yuen Wai,Arrival,34104,7341,421,41866,Heung Yuen Wai,After
+2026-10-16,Heung Yuen Wai,Departure,42878,5645,347,48870,Heung Yuen Wai,After
+2026-10-16,Huanggang,Arrival,33194,5640,890,39724,Lok Ma Chau / Huanggang,After
+2026-10-16,Huanggang,Departure,43911,7884,1100,52895,Lok Ma Chau / Huanggang,After
+2026-10-16,Man Kam To,Arrival,3599,1021,22,4642,Man Kam To,After
+2026-10-16,Man Kam To,Departure,3733,640,21,4394,Man Kam To,After
+2026-10-16,Shenzhen Bay,Arrival,44183,12731,2045,58959,Shenzhen Bay,After
+2026-10-16,Shenzhen Bay,Departure,71851,15530,3070,90451,Shenzhen Bay,After
+2026-10-17,Lo Wu,Arrival,76121,17538,1025,94684,Lo Wu,After
+2026-10-17,Lo Wu,Departure,146653,22688,1262,170603,Lo Wu,After
+2026-10-17,Lok Ma Chau Spur Line,Arrival,53128,30199,672,83999,Lok Ma Chau Spur Line,After
+2026-10-17,Lok Ma Chau Spur Line,Departure,104386,28261,711,133358,Lok Ma Chau Spur Line,After
+2026-10-17,Heung Yuen Wai,Arrival,32606,11544,269,44419,Heung Yuen Wai,After
+2026-10-17,Heung Yuen Wai,Departure,54580,7636,421,62637,Heung Yuen Wai,After
+2026-10-17,Huanggang,Arrival,44914,9898,891,55703,Lok Ma Chau / Huanggang,After
+2026-10-17,Huanggang,Departure,61983,11708,970,74661,Lok Ma Chau / Huanggang,After
+2026-10-17,Man Kam To,Arrival,2367,1539,23,3929,Man Kam To,After
+2026-10-17,Man Kam To,Departure,4174,814,28,5016,Man Kam To,After
+2026-10-17,Shenzhen Bay,Arrival,46389,23417,2400,72206,Shenzhen Bay,After
+2026-10-17,Shenzhen Bay,Departure,106283,20304,2424,129011,Shenzhen Bay,After
+2026-10-18,Lo Wu,Arrival,112679,11924,1093,125696,Lo Wu,After
+2026-10-18,Lo Wu,Departure,114856,17494,1066,133416,Lo Wu,After
+2026-10-18,Lok Ma Chau Spur Line,Arrival,74899,20457,597,95953,Lok Ma Chau Spur Line,After
+2026-10-18,Lok Ma Chau Spur Line,Departure,85414,20990,650,107054,Lok Ma Chau Spur Line,After
+2026-10-18,Heung Yuen Wai,Arrival,42941,9849,485,53275,Heung Yuen Wai,After
+2026-10-18,Heung Yuen Wai,Departure,47571,7085,411,55067,Heung Yuen Wai,After
+2026-10-18,Huanggang,Arrival,66409,7586,907,74902,Lok Ma Chau / Huanggang,After
+2026-10-18,Huanggang,Departure,66856,9246,1064,77166,Lok Ma Chau / Huanggang,After
+2026-10-18,Man Kam To,Arrival,2517,1177,33,3727,Man Kam To,After
+2026-10-18,Man Kam To,Departure,2638,628,17,3283,Man Kam To,After
+2026-10-18,Shenzhen Bay,Arrival,77028,15158,2902,95088,Shenzhen Bay,After
+2026-10-18,Shenzhen Bay,Departure,79410,17062,2696,99168,Shenzhen Bay,After
+2026-10-19,Lo Wu,Arrival,152432,12807,1340,166579,Lo Wu,After
+2026-10-19,Lo Wu,Departure,63875,11416,1121,76412,Lo Wu,After
+2026-10-19,Lok Ma Chau Spur Line,Arrival,110482,16387,900,127769,Lok Ma Chau Spur Line,After
+2026-10-19,Lok Ma Chau Spur Line,Departure,46320,11872,472,58664,Lok Ma Chau Spur Line,After
+2026-10-19,Heung Yuen Wai,Arrival,58745,8011,367,67123,Heung Yuen Wai,After
+2026-10-19,Heung Yuen Wai,Departure,28569,3445,433,32447,Heung Yuen Wai,After
+2026-10-19,Huanggang,Arrival,71163,6811,994,78968,Lok Ma Chau / Huanggang,After
+2026-10-19,Huanggang,Departure,30978,5710,1011,37699,Lok Ma Chau / Huanggang,After
+2026-10-19,Man Kam To,Arrival,4648,902,17,5567,Man Kam To,After
+2026-10-19,Man Kam To,Departure,1768,380,18,2166,Man Kam To,After
+2026-10-19,Shenzhen Bay,Arrival,121513,14259,4331,140103,Shenzhen Bay,After
+2026-10-19,Shenzhen Bay,Departure,38066,10048,2170,50284,Shenzhen Bay,After
+2026-10-20,Lo Wu,Arrival,84858,13398,1211,99467,Lo Wu,After
+2026-10-20,Lo Wu,Departure,73067,14303,1302,88672,Lo Wu,After
+2026-10-20,Lok Ma Chau Spur Line,Arrival,59388,17549,674,77611,Lok Ma Chau Spur Line,After
+2026-10-20,Lok Ma Chau Spur Line,Departure,51959,14963,646,67568,Lok Ma Chau Spur Line,After
+2026-10-20,Heung Yuen Wai,Arrival,36361,8185,512,45058,Heung Yuen Wai,After
+2026-10-20,Heung Yuen Wai,Departure,32738,4581,400,37719,Heung Yuen Wai,After
+2026-10-20,Huanggang,Arrival,38169,7194,809,46172,Lok Ma Chau / Huanggang,After
+2026-10-20,Huanggang,Departure,33252,7003,979,41234,Lok Ma Chau / Huanggang,After
+2026-10-20,Man Kam To,Arrival,3570,1352,26,4948,Man Kam To,After
+2026-10-20,Man Kam To,Departure,3121,684,12,3817,Man Kam To,After
+2026-10-20,Shenzhen Bay,Arrival,54125,15031,2909,72065,Shenzhen Bay,After
+2026-10-20,Shenzhen Bay,Departure,41487,13318,2448,57253,Shenzhen Bay,After
+2026-10-21,Lo Wu,Arrival,74339,11882,1173,87394,Lo Wu,After
+2026-10-21,Lo Wu,Departure,72953,13809,1173,87935,Lo Wu,After
+2026-10-21,Lok Ma Chau Spur Line,Arrival,52470,16854,573,69897,Lok Ma Chau Spur Line,After
+2026-10-21,Lok Ma Chau Spur Line,Departure,51744,14854,618,67216,Lok Ma Chau Spur Line,After
+2026-10-21,Heung Yuen Wai,Arrival,33137,9078,474,42689,Heung Yuen Wai,After
+2026-10-21,Heung Yuen Wai,Departure,32166,4815,333,37314,Heung Yuen Wai,After
+2026-10-21,Huanggang,Arrival,32252,6063,778,39093,Lok Ma Chau / Huanggang,After
+2026-10-21,Huanggang,Departure,33379,7607,1016,42002,Lok Ma Chau / Huanggang,After
+2026-10-21,Man Kam To,Arrival,3545,1268,18,4831,Man Kam To,After
+2026-10-21,Man Kam To,Departure,3146,581,8,3735,Man Kam To,After
+2026-10-21,Shenzhen Bay,Arrival,43766,13447,2646,59859,Shenzhen Bay,After
+2026-10-21,Shenzhen Bay,Departure,40692,15246,2913,58851,Shenzhen Bay,After
+2026-10-22,Lo Wu,Arrival,74454,11640,1192,87286,Lo Wu,After
+2026-10-22,Lo Wu,Departure,74710,13716,1334,89760,Lo Wu,After
+2026-10-22,Lok Ma Chau Spur Line,Arrival,52560,16506,630,69696,Lok Ma Chau Spur Line,After
+2026-10-22,Lok Ma Chau Spur Line,Departure,53823,15200,586,69609,Lok Ma Chau Spur Line,After
+2026-10-22,Heung Yuen Wai,Arrival,32998,7685,472,41155,Heung Yuen Wai,After
+2026-10-22,Heung Yuen Wai,Departure,33247,4841,527,38615,Heung Yuen Wai,After
+2026-10-22,Huanggang,Arrival,33700,5678,947,40325,Lok Ma Chau / Huanggang,After
+2026-10-22,Huanggang,Departure,35272,6623,1224,43119,Lok Ma Chau / Huanggang,After
+2026-10-22,Man Kam To,Arrival,3799,1003,27,4829,Man Kam To,After
+2026-10-22,Man Kam To,Departure,3316,575,19,3910,Man Kam To,After
+2026-10-22,Shenzhen Bay,Arrival,43438,12705,2573,58716,Shenzhen Bay,After
+2026-10-22,Shenzhen Bay,Departure,42849,11963,3778,58590,Shenzhen Bay,After
+2026-10-23,Lo Wu,Arrival,76041,13125,1240,90406,Lo Wu,After
+2026-10-23,Lo Wu,Departure,90046,15319,1225,106590,Lo Wu,After
+2026-10-23,Lok Ma Chau Spur Line,Arrival,53633,18049,685,72367,Lok Ma Chau Spur Line,After
+2026-10-23,Lok Ma Chau Spur Line,Departure,65236,17036,703,82975,Lok Ma Chau Spur Line,After
+2026-10-23,Heung Yuen Wai,Arrival,33970,7790,288,42048,Heung Yuen Wai,After
+2026-10-23,Heung Yuen Wai,Departure,38844,4946,590,44380,Heung Yuen Wai,After
+2026-10-23,Huanggang,Arrival,34775,6261,1021,42057,Lok Ma Chau / Huanggang,After
+2026-10-23,Huanggang,Departure,40433,7275,892,48600,Lok Ma Chau / Huanggang,After
+2026-10-23,Man Kam To,Arrival,3522,1005,7,4534,Man Kam To,After
+2026-10-23,Man Kam To,Departure,3666,555,37,4258,Man Kam To,After
+2026-10-23,Shenzhen Bay,Arrival,45560,14765,2666,62991,Shenzhen Bay,After
+2026-10-23,Shenzhen Bay,Departure,57193,14000,2681,73874,Shenzhen Bay,After
+2026-10-24,Lo Wu,Arrival,97804,25403,1325,124532,Lo Wu,After
+2026-10-24,Lo Wu,Departure,125077,30632,1308,157017,Lo Wu,After
+2026-10-24,Lok Ma Chau Spur Line,Arrival,65367,41774,901,108042,Lok Ma Chau Spur Line,After
+2026-10-24,Lok Ma Chau Spur Line,Departure,87777,32004,693,120474,Lok Ma Chau Spur Line,After
+2026-10-24,Heung Yuen Wai,Arrival,35177,13194,463,48834,Heung Yuen Wai,After
+2026-10-24,Heung Yuen Wai,Departure,43147,8460,313,51920,Heung Yuen Wai,After
+2026-10-24,Huanggang,Arrival,46815,15292,1179,63286,Lok Ma Chau / Huanggang,After
+2026-10-24,Huanggang,Departure,49303,16443,1043,66789,Lok Ma Chau / Huanggang,After
+2026-10-24,Man Kam To,Arrival,2390,1079,23,3492,Man Kam To,After
+2026-10-24,Man Kam To,Departure,3022,678,14,3714,Man Kam To,After
+2026-10-24,Shenzhen Bay,Arrival,54004,31235,3286,88525,Shenzhen Bay,After
+2026-10-24,Shenzhen Bay,Departure,69701,26373,2773,98847,Shenzhen Bay,After
+2026-10-25,Lo Wu,Arrival,104490,16911,1282,122683,Lo Wu,After
+2026-10-25,Lo Wu,Departure,73045,22636,1121,96802,Lo Wu,After
+2026-10-25,Lok Ma Chau Spur Line,Arrival,69085,26117,774,95976,Lok Ma Chau Spur Line,After
+2026-10-25,Lok Ma Chau Spur Line,Departure,50680,22696,672,74048,Lok Ma Chau Spur Line,After
+2026-10-25,Heung Yuen Wai,Arrival,46247,11649,376,58272,Heung Yuen Wai,After
+2026-10-25,Heung Yuen Wai,Departure,33782,7734,529,42045,Heung Yuen Wai,After
+2026-10-25,Huanggang,Arrival,59788,11429,1197,72414,Lok Ma Chau / Huanggang,After
+2026-10-25,Huanggang,Departure,40385,27729,1255,69369,Lok Ma Chau / Huanggang,After
+2026-10-25,Man Kam To,Arrival,3145,1098,24,4267,Man Kam To,After
+2026-10-25,Man Kam To,Departure,1985,522,18,2525,Man Kam To,After
+2026-10-25,Shenzhen Bay,Arrival,78828,21463,3062,103353,Shenzhen Bay,After
+2026-10-25,Shenzhen Bay,Departure,47497,23862,2605,73964,Shenzhen Bay,After
+2026-10-26,Lo Wu,Arrival,82242,13367,1204,96813,Lo Wu,After
+2026-10-26,Lo Wu,Departure,75743,14856,1256,91855,Lo Wu,After
+2026-10-26,Lok Ma Chau Spur Line,Arrival,57507,17274,690,75471,Lok Ma Chau Spur Line,After
+2026-10-26,Lok Ma Chau Spur Line,Departure,53770,14616,700,69086,Lok Ma Chau Spur Line,After
+2026-10-26,Heung Yuen Wai,Arrival,35663,8394,431,44488,Heung Yuen Wai,After
+2026-10-26,Heung Yuen Wai,Departure,33979,4593,510,39082,Heung Yuen Wai,After
+2026-10-26,Huanggang,Arrival,37604,7308,1042,45954,Lok Ma Chau / Huanggang,After
+2026-10-26,Huanggang,Departure,35206,12892,1148,49246,Lok Ma Chau / Huanggang,After
+2026-10-26,Man Kam To,Arrival,3819,1041,19,4879,Man Kam To,After
+2026-10-26,Man Kam To,Departure,3324,566,3,3893,Man Kam To,After
+2026-10-26,Shenzhen Bay,Arrival,49521,15573,3125,68219,Shenzhen Bay,After
+2026-10-26,Shenzhen Bay,Departure,43421,13768,2463,59652,Shenzhen Bay,After
+2026-10-27,Lo Wu,Arrival,75713,12095,1205,89013,Lo Wu,After
+2026-10-27,Lo Wu,Departure,74661,14628,1122,90411,Lo Wu,After
+2026-10-27,Lok Ma Chau Spur Line,Arrival,52619,17184,637,70440,Lok Ma Chau Spur Line,After
+2026-10-27,Lok Ma Chau Spur Line,Departure,52583,15516,561,68660,Lok Ma Chau Spur Line,After
+2026-10-27,Heung Yuen Wai,Arrival,33880,8576,440,42896,Heung Yuen Wai,After
+2026-10-27,Heung Yuen Wai,Departure,33746,4899,483,39128,Heung Yuen Wai,After
+2026-10-27,Huanggang,Arrival,33743,6262,992,40997,Lok Ma Chau / Huanggang,After
+2026-10-27,Huanggang,Departure,34860,7308,942,43110,Lok Ma Chau / Huanggang,After
+2026-10-27,Man Kam To,Arrival,3599,1251,16,4866,Man Kam To,After
+2026-10-27,Man Kam To,Departure,3608,599,19,4226,Man Kam To,After
+2026-10-27,Shenzhen Bay,Arrival,43902,15434,3861,63197,Shenzhen Bay,After
+2026-10-27,Shenzhen Bay,Departure,42315,13447,2119,57881,Shenzhen Bay,After
+2026-10-28,Lo Wu,Arrival,75961,12520,1264,89745,Lo Wu,After
+2026-10-28,Lo Wu,Departure,75757,15021,1317,92095,Lo Wu,After
+2026-10-28,Lok Ma Chau Spur Line,Arrival,53472,17244,694,71410,Lok Ma Chau Spur Line,After
+2026-10-28,Lok Ma Chau Spur Line,Departure,54203,15546,670,70419,Lok Ma Chau Spur Line,After
+2026-10-28,Heung Yuen Wai,Arrival,34450,8600,446,43496,Heung Yuen Wai,After
+2026-10-28,Heung Yuen Wai,Departure,34269,5041,393,39703,Heung Yuen Wai,After
+2026-10-28,Huanggang,Arrival,34082,7085,1011,42178,Lok Ma Chau / Huanggang,After
+2026-10-28,Huanggang,Departure,35237,8176,905,44318,Lok Ma Chau / Huanggang,After
+2026-10-28,Man Kam To,Arrival,3946,1730,29,5705,Man Kam To,After
+2026-10-28,Man Kam To,Departure,3391,589,22,4002,Man Kam To,After
+2026-10-28,Shenzhen Bay,Arrival,43529,14534,3131,61194,Shenzhen Bay,After
+2026-10-28,Shenzhen Bay,Departure,42836,13810,2324,58970,Shenzhen Bay,After
+2026-10-29,Lo Wu,Arrival,76331,12585,1325,90241,Lo Wu,After
+2026-10-29,Lo Wu,Departure,76902,15137,1357,93396,Lo Wu,After
+2026-10-29,Lok Ma Chau Spur Line,Arrival,52968,16994,710,70672,Lok Ma Chau Spur Line,After
+2026-10-29,Lok Ma Chau Spur Line,Departure,54992,15381,656,71029,Lok Ma Chau Spur Line,After
+2026-10-29,Heung Yuen Wai,Arrival,35004,8347,342,43693,Heung Yuen Wai,After
+2026-10-29,Heung Yuen Wai,Departure,35288,4928,458,40674,Heung Yuen Wai,After
+2026-10-29,Huanggang,Arrival,34541,6880,912,42333,Lok Ma Chau / Huanggang,After
+2026-10-29,Huanggang,Departure,35691,8202,915,44808,Lok Ma Chau / Huanggang,After
+2026-10-29,Man Kam To,Arrival,3798,1191,28,5017,Man Kam To,After
+2026-10-29,Man Kam To,Departure,3344,596,19,3959,Man Kam To,After
+2026-10-29,Shenzhen Bay,Arrival,43830,14373,2619,60822,Shenzhen Bay,After
+2026-10-29,Shenzhen Bay,Departure,44572,13869,2195,60636,Shenzhen Bay,After
+2026-10-30,Lo Wu,Arrival,77643,17260,1354,96257,Lo Wu,After
+2026-10-30,Lo Wu,Departure,94192,20600,1376,116168,Lo Wu,After
+2026-10-30,Lok Ma Chau Spur Line,Arrival,54008,21862,719,76589,Lok Ma Chau Spur Line,After
+2026-10-30,Lok Ma Chau Spur Line,Departure,66841,17665,620,85126,Lok Ma Chau Spur Line,After
+2026-10-30,Heung Yuen Wai,Arrival,35618,8763,646,45027,Heung Yuen Wai,After
+2026-10-30,Heung Yuen Wai,Departure,40863,5147,598,46608,Heung Yuen Wai,After
+2026-10-30,Huanggang,Arrival,35120,11060,989,47169,Lok Ma Chau / Huanggang,After
+2026-10-30,Huanggang,Departure,41649,13072,1085,55806,Lok Ma Chau / Huanggang,After
+2026-10-30,Man Kam To,Arrival,3626,901,18,4545,Man Kam To,After
+2026-10-30,Man Kam To,Departure,3789,646,20,4455,Man Kam To,After
+2026-10-30,Shenzhen Bay,Arrival,47480,20381,2983,70844,Shenzhen Bay,After
+2026-10-30,Shenzhen Bay,Departure,60195,19396,3264,82855,Shenzhen Bay,After
+2026-10-31,Lo Wu,Arrival,84511,28553,1448,114512,Lo Wu,After
+2026-10-31,Lo Wu,Departure,112161,37433,1487,151081,Lo Wu,After
+2026-10-31,Lok Ma Chau Spur Line,Arrival,56818,47209,1052,105079,Lok Ma Chau Spur Line,After
+2026-10-31,Lok Ma Chau Spur Line,Departure,78792,33818,744,113354,Lok Ma Chau Spur Line,After
+2026-10-31,Heung Yuen Wai,Arrival,36667,13822,626,51115,Heung Yuen Wai,After
+2026-10-31,Heung Yuen Wai,Departure,45528,8859,580,54967,Heung Yuen Wai,After
+2026-10-31,Huanggang,Arrival,48294,21187,998,70479,Lok Ma Chau / Huanggang,After
+2026-10-31,Huanggang,Departure,53629,27554,1112,82295,Lok Ma Chau / Huanggang,After
+2026-10-31,Man Kam To,Arrival,2701,1445,23,4169,Man Kam To,After
+2026-10-31,Man Kam To,Departure,3492,700,7,4199,Man Kam To,After
+2026-10-31,Shenzhen Bay,Arrival,53789,36561,2509,92859,Shenzhen Bay,After
+2026-10-31,Shenzhen Bay,Departure,72741,29690,2799,105230,Shenzhen Bay,After
+2026-11-01,Lo Wu,Arrival,108367,16071,1120,125558,Lo Wu,After
+2026-11-01,Lo Wu,Departure,75188,22488,1129,98805,Lo Wu,After
+2026-11-01,Lok Ma Chau Spur Line,Arrival,73242,25014,675,98931,Lok Ma Chau Spur Line,After
+2026-11-01,Lok Ma Chau Spur Line,Departure,53029,24268,668,77965,Lok Ma Chau Spur Line,After
+2026-11-01,Heung Yuen Wai,Arrival,47714,9266,428,57408,Heung Yuen Wai,After
+2026-11-01,Heung Yuen Wai,Departure,34123,7607,288,42018,Heung Yuen Wai,After
+2026-11-01,Huanggang,Arrival,62023,9941,832,72796,Lok Ma Chau / Huanggang,After
+2026-11-01,Huanggang,Departure,43702,35110,1246,80058,Lok Ma Chau / Huanggang,After
+2026-11-01,Man Kam To,Arrival,3403,1485,18,4906,Man Kam To,After
+2026-11-01,Man Kam To,Departure,2067,581,15,2663,Man Kam To,After
+2026-11-01,Shenzhen Bay,Arrival,80826,18977,2132,101935,Shenzhen Bay,After
+2026-11-01,Shenzhen Bay,Departure,48316,29217,2655,80188,Shenzhen Bay,After
+2026-11-02,Lo Wu,Arrival,80751,12386,1181,94318,Lo Wu,After
+2026-11-02,Lo Wu,Departure,73189,13763,1102,88054,Lo Wu,After
+2026-11-02,Lok Ma Chau Spur Line,Arrival,55822,16037,604,72463,Lok Ma Chau Spur Line,After
+2026-11-02,Lok Ma Chau Spur Line,Departure,52429,14141,652,67222,Lok Ma Chau Spur Line,After
+2026-11-02,Heung Yuen Wai,Arrival,35360,7586,252,43198,Heung Yuen Wai,After
+2026-11-02,Heung Yuen Wai,Departure,32942,4379,286,37607,Heung Yuen Wai,After
+2026-11-02,Huanggang,Arrival,38047,6536,839,45422,Lok Ma Chau / Huanggang,After
+2026-11-02,Huanggang,Departure,35504,7751,1023,44278,Lok Ma Chau / Huanggang,After
+2026-11-02,Man Kam To,Arrival,3794,825,22,4641,Man Kam To,After
+2026-11-02,Man Kam To,Departure,3401,532,18,3951,Man Kam To,After
+2026-11-02,Shenzhen Bay,Arrival,47728,12298,2251,62277,Shenzhen Bay,After
+2026-11-02,Shenzhen Bay,Departure,42818,12225,2408,57451,Shenzhen Bay,After
+2026-11-03,Lo Wu,Arrival,72869,11485,1110,85464,Lo Wu,After
+2026-11-03,Lo Wu,Departure,73760,12802,1054,87616,Lo Wu,After
+2026-11-03,Lok Ma Chau Spur Line,Arrival,50853,15799,527,67179,Lok Ma Chau Spur Line,After
+2026-11-03,Lok Ma Chau Spur Line,Departure,51678,14081,517,66276,Lok Ma Chau Spur Line,After
+2026-11-03,Heung Yuen Wai,Arrival,32237,7355,482,40074,Heung Yuen Wai,After
+2026-11-03,Heung Yuen Wai,Departure,32779,4496,330,37605,Heung Yuen Wai,After
+2026-11-03,Huanggang,Arrival,33495,5741,810,40046,Lok Ma Chau / Huanggang,After
+2026-11-03,Huanggang,Departure,33959,6486,848,41293,Lok Ma Chau / Huanggang,After
+2026-11-03,Man Kam To,Arrival,3454,848,35,4337,Man Kam To,After
+2026-11-03,Man Kam To,Departure,3101,519,11,3631,Man Kam To,After
+2026-11-03,Shenzhen Bay,Arrival,42413,12515,2454,57382,Shenzhen Bay,After
+2026-11-03,Shenzhen Bay,Departure,41142,11477,2034,54653,Shenzhen Bay,After
+2026-11-04,Lo Wu,Arrival,73455,11750,1309,86514,Lo Wu,After
+2026-11-04,Lo Wu,Departure,73427,13918,1151,88496,Lo Wu,After
+2026-11-04,Lok Ma Chau Spur Line,Arrival,51085,15548,604,67237,Lok Ma Chau Spur Line,After
+2026-11-04,Lok Ma Chau Spur Line,Departure,51938,14568,546,67052,Lok Ma Chau Spur Line,After
+2026-11-04,Heung Yuen Wai,Arrival,33876,8566,346,42788,Heung Yuen Wai,After
+2026-11-04,Heung Yuen Wai,Departure,33902,4801,302,39005,Heung Yuen Wai,After
+2026-11-04,Huanggang,Arrival,34278,6506,765,41549,Lok Ma Chau / Huanggang,After
+2026-11-04,Huanggang,Departure,34651,7054,867,42572,Lok Ma Chau / Huanggang,After
+2026-11-04,Man Kam To,Arrival,3601,882,25,4508,Man Kam To,After
+2026-11-04,Man Kam To,Departure,3366,636,23,4025,Man Kam To,After
+2026-11-04,Shenzhen Bay,Arrival,41735,13039,2983,57757,Shenzhen Bay,After
+2026-11-04,Shenzhen Bay,Departure,42311,12315,2273,56899,Shenzhen Bay,After
+2026-11-05,Lo Wu,Arrival,74786,12186,1097,88069,Lo Wu,After
+2026-11-05,Lo Wu,Departure,75465,13881,1078,90424,Lo Wu,After
+2026-11-05,Lok Ma Chau Spur Line,Arrival,51493,16357,642,68492,Lok Ma Chau Spur Line,After
+2026-11-05,Lok Ma Chau Spur Line,Departure,53548,14843,623,69014,Lok Ma Chau Spur Line,After
+2026-11-05,Heung Yuen Wai,Arrival,33993,7894,423,42310,Heung Yuen Wai,After
+2026-11-05,Heung Yuen Wai,Departure,34742,4740,392,39874,Heung Yuen Wai,After
+2026-11-05,Huanggang,Arrival,35124,6194,820,42138,Lok Ma Chau / Huanggang,After
+2026-11-05,Huanggang,Departure,36306,6719,949,43974,Lok Ma Chau / Huanggang,After
+2026-11-05,Man Kam To,Arrival,3558,972,29,4559,Man Kam To,After
+2026-11-05,Man Kam To,Departure,3316,531,13,3860,Man Kam To,After
+2026-11-05,Shenzhen Bay,Arrival,42279,13644,2480,58403,Shenzhen Bay,After
+2026-11-05,Shenzhen Bay,Departure,43606,11945,1693,57244,Shenzhen Bay,After
+2026-11-06,Lo Wu,Arrival,76620,13369,1283,91272,Lo Wu,After
+2026-11-06,Lo Wu,Departure,93501,16225,1409,111135,Lo Wu,After
+2026-11-06,Lok Ma Chau Spur Line,Arrival,53023,18797,715,72535,Lok Ma Chau Spur Line,After
+2026-11-06,Lok Ma Chau Spur Line,Departure,68209,18183,720,87112,Lok Ma Chau Spur Line,After
+2026-11-06,Heung Yuen Wai,Arrival,35317,8307,500,44124,Heung Yuen Wai,After
+2026-11-06,Heung Yuen Wai,Departure,41149,5899,428,47476,Heung Yuen Wai,After
+2026-11-06,Huanggang,Arrival,36726,6666,976,44368,Lok Ma Chau / Huanggang,After
+2026-11-06,Huanggang,Departure,43943,7702,760,52405,Lok Ma Chau / Huanggang,After
+2026-11-06,Man Kam To,Arrival,3421,993,21,4435,Man Kam To,After
+2026-11-06,Man Kam To,Departure,3693,563,14,4270,Man Kam To,After
+2026-11-06,Shenzhen Bay,Arrival,45210,15345,2844,63399,Shenzhen Bay,After
+2026-11-06,Shenzhen Bay,Departure,61331,14176,1891,77398,Shenzhen Bay,After
+2026-11-07,Lo Wu,Arrival,86696,18247,1229,106172,Lo Wu,After
+2026-11-07,Lo Wu,Departure,117740,23000,1369,142109,Lo Wu,After
+2026-11-07,Lok Ma Chau Spur Line,Arrival,58047,31454,809,90310,Lok Ma Chau Spur Line,After
+2026-11-07,Lok Ma Chau Spur Line,Departure,83177,28850,785,112812,Lok Ma Chau Spur Line,After
+2026-11-07,Heung Yuen Wai,Arrival,38100,12677,345,51122,Heung Yuen Wai,After
+2026-11-07,Heung Yuen Wai,Departure,49398,8346,539,58283,Heung Yuen Wai,After
+2026-11-07,Huanggang,Arrival,54567,11189,874,66630,Lok Ma Chau / Huanggang,After
+2026-11-07,Huanggang,Departure,60377,12317,809,73503,Lok Ma Chau / Huanggang,After
+2026-11-07,Man Kam To,Arrival,2593,1291,14,3898,Man Kam To,After
+2026-11-07,Man Kam To,Departure,3794,740,13,4547,Man Kam To,After
+2026-11-07,Shenzhen Bay,Arrival,53825,22972,2094,78891,Shenzhen Bay,After
+2026-11-07,Shenzhen Bay,Departure,74440,21100,1772,97312,Shenzhen Bay,After
+2026-11-08,Lo Wu,Arrival,114781,15192,1239,131212,Lo Wu,After
+2026-11-08,Lo Wu,Departure,78832,19401,1215,99448,Lo Wu,After
+2026-11-08,Lok Ma Chau Spur Line,Arrival,74829,23675,724,99228,Lok Ma Chau Spur Line,After
+2026-11-08,Lok Ma Chau Spur Line,Departure,54400,22608,662,77670,Lok Ma Chau Spur Line,After
+2026-11-08,Heung Yuen Wai,Arrival,50119,11812,401,62332,Heung Yuen Wai,After
+2026-11-08,Heung Yuen Wai,Departure,35864,8325,338,44527,Heung Yuen Wai,After
+2026-11-08,Huanggang,Arrival,70537,8649,842,80028,Lok Ma Chau / Huanggang,After
+2026-11-08,Huanggang,Departure,45219,10095,954,56268,Lok Ma Chau / Huanggang,After
+2026-11-08,Man Kam To,Arrival,3505,967,21,4493,Man Kam To,After
+2026-11-08,Man Kam To,Departure,1976,565,19,2560,Man Kam To,After
+2026-11-08,Shenzhen Bay,Arrival,82773,18505,1876,103154,Shenzhen Bay,After
+2026-11-08,Shenzhen Bay,Departure,48783,20000,2210,70993,Shenzhen Bay,After
+2026-11-09,Lo Wu,Arrival,82075,12889,1227,96191,Lo Wu,After
+2026-11-09,Lo Wu,Departure,74842,14036,1266,90144,Lo Wu,After
+2026-11-09,Lok Ma Chau Spur Line,Arrival,57127,16064,658,73849,Lok Ma Chau Spur Line,After
+2026-11-09,Lok Ma Chau Spur Line,Departure,52959,14124,660,67743,Lok Ma Chau Spur Line,After
+2026-11-09,Heung Yuen Wai,Arrival,36010,9206,279,45495,Heung Yuen Wai,After
+2026-11-09,Heung Yuen Wai,Departure,34086,4627,521,39234,Heung Yuen Wai,After
+2026-11-09,Huanggang,Arrival,39810,6849,815,47474,Lok Ma Chau / Huanggang,After
+2026-11-09,Huanggang,Departure,35798,6997,990,43785,Lok Ma Chau / Huanggang,After
+2026-11-09,Man Kam To,Arrival,3608,1157,16,4781,Man Kam To,After
+2026-11-09,Man Kam To,Departure,3403,575,36,4014,Man Kam To,After
+2026-11-09,Shenzhen Bay,Arrival,48607,14221,1840,64668,Shenzhen Bay,After
+2026-11-09,Shenzhen Bay,Departure,44085,12393,2405,58883,Shenzhen Bay,After
+2026-11-10,Lo Wu,Arrival,75433,12430,1191,89054,Lo Wu,After
+2026-11-10,Lo Wu,Departure,74026,13957,1177,89160,Lo Wu,After
+2026-11-10,Lok Ma Chau Spur Line,Arrival,52240,15995,609,68844,Lok Ma Chau Spur Line,After
+2026-11-10,Lok Ma Chau Spur Line,Departure,52683,14679,576,67938,Lok Ma Chau Spur Line,After
+2026-11-10,Heung Yuen Wai,Arrival,33320,7374,296,40990,Heung Yuen Wai,After
+2026-11-10,Heung Yuen Wai,Departure,33471,4993,407,38871,Heung Yuen Wai,After
+2026-11-10,Huanggang,Arrival,35051,6837,818,42706,Lok Ma Chau / Huanggang,After
+2026-11-10,Huanggang,Departure,35746,7191,895,43832,Lok Ma Chau / Huanggang,After
+2026-11-10,Man Kam To,Arrival,3724,1147,24,4895,Man Kam To,After
+2026-11-10,Man Kam To,Departure,3297,544,15,3856,Man Kam To,After
+2026-11-10,Shenzhen Bay,Arrival,43874,15605,1863,61342,Shenzhen Bay,After
+2026-11-10,Shenzhen Bay,Departure,43045,12856,2239,58140,Shenzhen Bay,After
+2026-11-11,Lo Wu,Arrival,74372,14089,1216,89677,Lo Wu,After
+2026-11-11,Lo Wu,Departure,74243,16905,1290,92438,Lo Wu,After
+2026-11-11,Lok Ma Chau Spur Line,Arrival,51472,17996,643,70111,Lok Ma Chau Spur Line,After
+2026-11-11,Lok Ma Chau Spur Line,Departure,52500,16282,563,69345,Lok Ma Chau Spur Line,After
+2026-11-11,Heung Yuen Wai,Arrival,33664,9033,355,43052,Heung Yuen Wai,After
+2026-11-11,Heung Yuen Wai,Departure,34238,5300,363,39901,Heung Yuen Wai,After
+2026-11-11,Huanggang,Arrival,35404,8278,855,44537,Lok Ma Chau / Huanggang,After
+2026-11-11,Huanggang,Departure,36028,8991,1012,46031,Lok Ma Chau / Huanggang,After
+2026-11-11,Man Kam To,Arrival,3666,982,41,4689,Man Kam To,After
+2026-11-11,Man Kam To,Departure,3324,568,23,3915,Man Kam To,After
+2026-11-11,Shenzhen Bay,Arrival,43463,18483,2029,63975,Shenzhen Bay,After
+2026-11-11,Shenzhen Bay,Departure,43066,14966,1979,60011,Shenzhen Bay,After

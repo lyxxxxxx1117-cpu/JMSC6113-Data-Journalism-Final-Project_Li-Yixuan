@@ -1,0 +1,30 @@
+---
+title: "About Me"
+toc: false
+---
+
+<!-- Replace everything in [square brackets] with your own details. -->
+
+## Hello!
+
+I am Li Yixuan, a Master of Journalism student at the University of Hong Kong. This report examines passenger traffic before and after the opening of the new Huanggang Port, using official data to compare traveller composition, daily traffic patterns, and traffic shares across six land border crossings.
+
+## About this project
+
+This website is a practice project for **JMSC6113** (Fall 2026) at the
+University of Hong Kong.
+
+- **Question:** How Did Cross-Border Passenger Traffic Patterns Change After the Opening of the New Huanggang Port?
+- **Data:** Daily figure of passenger traffic
+  [Hong Kong Immigration Department](https://data.gov.hk/en-data/dataset/hk-immd-set5-statistics-daily-passenger-traffic),
+- **Tools:** R, the tidyverse, plotly and Quarto.
+- **Code and data:** [link to your GitHub repository]
+
+## Use of AI tools
+
+Yes, I used ChatGPT to help identify and troubleshoot error messages in my code. All R code, news drafting, code revisions and optimizations were completed by me. I personally reviewed and tested the modified R code, verified the data analysis results and outputs, and checked the accuracy and integrity of the news text myself.
+
+## Contact
+
+- Email: u3689018@connect.hku.hk
+- GitHub: [github.com/your-username]

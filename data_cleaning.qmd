@@ -1,0 +1,75 @@
+---
+title: "data_cleaning"
+format: html
+---
+```{r}
+library(tidyverse)
+```
+
+```{r}
+df <- read_csv("data/statistics_on_daily_passenger_traffic (4).csv")
+glimpse(df)
+```
+
+```{r}
+df1 <- df |>
+    rename(
+    date = `Date`,
+    control_point = `Control Point`,
+    direction = `Arrival / Departure`,
+    hk_residents = `Hong Kong Residents`,
+    mainland_visitors = `Mainland Visitors`,
+    other_visitors = `Other Visitors`,
+    total = Total
+  )
+glimpse(df1)
+```
+
+```{r}
+df2 <- df1 |>
+  mutate(date = as.Date(date, format = "%d-%m-%Y"))
+
+glimpse(df2)
+```
+
+```{r}
+sum(is.na(df2))
+```
+
+```{r}
+df2 |>
+  count(date, control_point, direction) |>
+  filter(n > 1)
+```
+
+```{r}
+df2 |>
+  distinct(control_point)
+
+df2 |>
+  distinct(direction)
+```
+
+```{r}
+df3 <- df2 |>
+  filter(
+    (date >= as.Date("2026-09-12") & date <= as.Date("2026-10-11")) |
+    (date >= as.Date("2026-10-13") & date <= as.Date("2026-11-11")),
+    control_point %in% c("Lo Wu" , "Lok Ma Chau" , "Lok Ma Chau Spur Line" , "Heung Yuen Wai" , "Man Kam To" ,  "Shenzhen Bay" , "Huanggang") 
+  )
+
+glimpse(df3)
+```
+```{r}
+df4 <- df3 |>
+  mutate(crossing = recode(control_point,
+      "Lok Ma Chau" = "Lok Ma Chau / Huanggang",
+      "Huanggang" = "Lok Ma Chau / Huanggang"),
+  period = if_else(date < as.Date("2026-10-12"),"Before","After"))
+
+glimpse(df4)
+```
+
+```{r}
+write_csv(df4, "data/statistics_on_daily_passenger_traffic_clean.csv")
+```

@@ -1,0 +1,166 @@
+---
+title: "How Has Cross-Border Passenger Traffic Changed Since the New Huanggang Port Opened?"
+subtitle: "Hong Kong residents account for nearly 80% of passenger trips in the first month, while Futian records the largest decline in traffic share among six land crossings."
+author: "Li Yixuan"
+date: "2026-11-21"
+date-format: "D MMMM YYYY"
+lang: en
+toc: false
+tbl-cap-location: bottom
+execute:
+  echo: false
+---
+
+At 6:30 a.m. on October 12, 2026, the new Huanggang Port welcomed its first passengers following seven years of redevelopment.[^opening]
+
+![The new Huanggang Port to Shenzhen.](picture/Huanggang.jpg){width=100%}
+
+On the Shenzhen side, the new port replaced the former Huanggang Port. On the Hong Kong side, it took over the passenger clearance functions of the former Lok Ma Chau Control Point.
+
+Using daily passenger traffic statistics from the Hong Kong Immigration Department, this article compares the 30 days before and after the opening, examining traveller composition, daily passenger traffic patterns, and changes in traffic distribution across six selected Hong Kong–Shenzhen land border crossings.
+
+Throughout this article, the names of border crossings in the analysis and visualisations follow the naming conventions of the Hong Kong Immigration Department. Accordingly, Lok Ma Chau and Huanggang are treated as the same cross-border corridor before and after redevelopment, while Lok Ma Chau Spur Line, which corresponds to Futian Port in Shenzhen, is treated as a separate crossing.
+
+| Shenzhen-side name | Hong Kong-side name |
+|:---|:---|
+| Huanggang Port | Lok Ma Chau (before opening) / Huanggang (after opening) |
+| Luohu Port | Lo Wu |
+| Futian Port | Lok Ma Chau Spur Line |
+| Liantang Port | Heung Yuen Wai |
+| Wenjindu Port | Man Kam To |
+| Shenzhen Bay Port | Shenzhen Bay |
+
+[Table 1. Corresponding names of the six selected land border crossings in Shenzhen and Hong Kong.]{.text-muted .small}
+
+## Daily Traffic Exceeded 100,000 Trips, with Hong Kong Residents Accounting for Nearly 80%
+
+During its first 30 full days of operation, from October 13 to November 11, 2026, the new Huanggang Port handled an average of approximately 103,370 passenger trips per day.
+
+Hong Kong residents accounted for 79.9% of these trips, compared with 18.2% for mainland visitors and 1.8% for other visitors.
+
+Passenger traffic was relatively balanced in both directions, with an average of 50,948 arrivals and 52,422 departures per day. Hong Kong residents were the largest traveller category in both directions.
+
+```{r}
+#| label: load-packages
+#| include: false
+
+library(tidyverse)
+library(plotly)
+```
+
+```{r}
+#| label: passenger-composition
+
+read_rds("out/p1_interactive.rds")
+```
+
+[Figure 1. Average daily passenger trips by direction and traveller category during the new Huanggang Port’s first 30 full days of operation. Source: Hong Kong Immigration Department; author’s calculations. Percentages may not total 100% due to rounding.]{.text-muted .small}
+
+With nearly four in five passenger trips made by Hong Kong residents, the new port primarily serves residents travelling across the border.
+
+The composition of passenger traffic is particularly relevant to the development of cross-border transport services. Hong Kong residents constitute the main passenger group that transport operators and port authorities need to accommodate at Huanggang.
+
+## Daily Traffic More Than Doubled, with Pronounced Weekend Peaks
+
+Average daily passenger traffic along the Huanggang–Lok Ma Chau cross-border corridor more than doubled following the redevelopment of Huanggang Port. Before the opening, the Hong Kong Immigration Department recorded approximately 45,048 passenger trips per day under Lok Ma Chau. After the opening, approximately 103,370 daily passenger trips were recorded under Huanggang—an increase of about 129.5%.
+
+Alongside the increase in overall traffic, weekend peaks were particularly prominent. Eight of the ten busiest days after the opening fell on a Saturday or Sunday. November 1 was the busiest day at the new port during the study period, with 152,854 passenger trips. Traffic on October 31 and October 18 also exceeded 150,000 trips.
+
+```{r}
+#| label: daily-passenger-traffic
+
+read_rds("out/p2_interactive.rds")
+```
+
+[Figure 2. Daily passenger trips in both directions at the former Lok Ma Chau Control Point and the new Huanggang Port during the two 30-day comparison periods. Dashed lines indicate average daily traffic: 45,048 trips before opening and 103,370 after opening. October 12 is excluded. Source: Hong Kong Immigration Department; author’s calculations.]{.text-muted .small}
+
+The peaks on October 31 and November 1 coincided with Halloween weekend, the Hong Kong Wine & Dine Festival and major concerts. Anticipating increased cross-border travel, the Hong Kong Government announced special transport and passenger clearance arrangements at Huanggang ahead of the weekend.[^halloween]
+
+Weekend peaks were already a feature of passenger traffic at the former Lok Ma Chau Control Point. With daily traffic more than doubling after redevelopment, this recurring pattern has become increasingly important to the operation of the new port.
+
+Weekends and major events are therefore key periods for transport arrangements, staffing and passenger clearance services at Huanggang.
+
+## Huanggang’s Traffic Share Rose to 14.56%, While Lo Wu Remained the Busiest Crossing
+
+The opening of the new Huanggang Port coincided with a noticeable shift in passenger traffic distribution across the six selected Hong Kong–Shenzhen land border crossings.
+
+During the 30 days before the opening, the former Lok Ma Chau Control Point accounted for approximately 6.48% of total passenger traffic across the six crossings. After the opening, Huanggang’s share rose to 14.56%, more than doubling its previous share.
+
+```{r}
+#| label: crossing-traffic-shares
+
+read_rds("out/p3_interactive.rds")
+```
+
+[Figure 3. Passenger traffic shares across six selected land border crossings during the two 30-day comparison periods. Shares are calculated using total passenger trips in both directions across the six crossings within each period. Source: Hong Kong Immigration Department.]{.text-muted .small}
+
+The figures show that Huanggang is taking on a substantially larger role in the Hong Kong–Shenzhen cross-border transport network.
+
+Lo Wu remained the busiest crossing, accounting for 28.79% of total passenger traffic after the opening. The most substantial decline in traffic share, however, was recorded at Lok Ma Chau Spur Line, which connects Hong Kong to Futian Port in Shenzhen.
+
+A comparison of percentage-point changes provides a clearer picture of how passenger traffic distribution shifted across the six crossings.
+
+![Figure 4. Percentage-point changes in passenger traffic shares across six selected land border crossings before and after the opening of the new Huanggang Port. Source: Hong Kong Immigration Department; author’s calculations.](out/p4.png){width=100%}
+
+## Lok Ma Chau Spur Line Recorded the Largest Decline in Traffic Share
+
+Lok Ma Chau Spur Line(Futian Port) recorded the largest decline in passenger traffic share among the six crossings examined.
+
+Its share fell from 26.49% to 22.56%, a decrease of 3.93 percentage points. Lo Wu (Luohu Port) and Shenzhen Bay Port recorded declines of 2.29 and 1.42 percentage points, respectively, while Heung Yuen Wai and Man Kam To experienced relatively minor changes.
+
+The distribution of these changes is particularly significant given the different transport modes serving the crossings. Huanggang is a road-based crossing, while Lok Ma Chau Spur Line is connected to Hong Kong’s railway network.
+
+The largest decline in traffic share following the opening of the new road crossing was therefore recorded at a railway crossing rather than another road crossing.
+
+The growing share of Huanggang highlights the changing role of road-based border crossings within a transport network where railway crossings remain major channels of passenger movement.
+
+These changes make the distribution of passenger demand between road and rail crossings an important issue for future cross-border transport planning.
+
+## Ending
+
+The first month of operation has established Huanggang as a more prominent crossing within the Hong Kong–Shenzhen land border network.
+
+Its growing passenger traffic, predominantly generated by Hong Kong residents, and recurring weekend peaks highlight the importance of transport connections and peak-period service arrangements.
+
+Beyond the operation of Huanggang itself, the changing distribution of passenger traffic across road and rail crossings makes the new port a significant development in the wider cross-border transport network.
+
+## Methodology and Data Sources
+
+### Data and Study Periods
+
+This article uses [Statistics on Daily Passenger Traffic](https://data.gov.hk/en-data/dataset/hk-immd-set5-statistics-daily-passenger-traffic), published by the Hong Kong Immigration Department. The dataset records passenger trips by date, control point, and travel direction, with breakdowns for Hong Kong residents, mainland visitors, and other visitors.
+
+The analysis uses the new Huanggang Port’s opening on October 12, 2026, as the dividing point and compares two periods of 30 days each:
+
+- **Before opening:** September 12 to October 11, 2026.
+- **After opening:** October 13 to November 11, 2026.
+
+October 12 is excluded because the new port began operating at 6:30 a.m., making it an incomplete day of operation.
+
+### Data Preparation
+
+Data preparation included standardising column names, converting dates, and checking for missing values and duplicate records with the same combination of date, control point, and travel direction.
+
+To compare traffic along the same cross-border route before and after redevelopment, records for the former Lok Ma Chau Control Point and the new Huanggang Port were grouped under “Lok Ma Chau / Huanggang.” Lok Ma Chau Spur Line was retained as a separate crossing.
+
+### Calculations
+
+- **Traveller composition:** Passenger trips during the 30-day post-opening period were summed separately by direction and traveller category, then divided by 30 to calculate daily averages. Each category’s share of total traffic was calculated by dividing its trips in both directions by total trips across all categories over the same period.
+
+- **Daily traffic and growth:** Arrivals and departures were added together for each date to calculate total daily passenger traffic. Average daily traffic for each period was calculated by dividing its total passenger trips by 30. The growth rate was calculated as “(post-opening daily average − pre-opening daily average) ÷ pre-opening daily average × 100%.” Post-opening dates were ranked by total daily traffic to identify peak dates and the number of weekend days among the ten busiest days.
+
+- **Traffic shares by crossing:** Total passenger trips were calculated for each of the six crossings—Lo Wu, Lok Ma Chau / Huanggang, Lok Ma Chau Spur Line, Heung Yuen Wai, Man Kam To, and Shenzhen Bay—within each period. Each crossing’s share was calculated by dividing its total trips by the combined total for all six crossings in that period. Changes in shares are expressed in percentage points.
+
+Passenger figures and percentages are rounded for presentation. Further details are available in [Data Cleaning](data_cleaning.qmd) and [Data Analysis](data_analysis.qmd).
+
+### Limitations
+
+The data measure passenger trips rather than unique individuals. A traveller crossing the border multiple times is counted more than once, and traveller categories do not indicate the purpose of travel.
+
+Traffic shares reflect only the six crossings selected for this study, rather than all Hong Kong control points. A decline in a crossing’s share does not necessarily mean that its absolute passenger volume fell or that its passengers switched to Huanggang.
+
+The two observation periods differ in their holiday schedules, distribution of weekends, and major events. The pre-opening period includes the mainland’s National Day holiday. This article therefore describes short-term changes before and after the opening, rather than attributing all differences in traffic to the new port itself.
+
+[^opening]: Hong Kong Government, remarks by the Secretary for Security on the opening of Huanggang Port, October 9, 2026, [opening time and arrangements](https://www.info.gov.hk/gia/general/202610/09/P2026100900418.htm); Liaison Office of the Central People’s Government in the Hong Kong SAR, article on the design and redevelopment of Huanggang Port, October 19, 2026, [redevelopment background](https://www.locpg.gov.cn/20261019/87db995fc5624001ba06eb1bdc5695dd/c.html). Both sources are in Chinese.
+
+[^halloween]: Hong Kong Government News, “Huanggang Port ready for travel rush,” October 28, 2026, [anticipated Halloween weekend traffic and operational arrangements](https://www.news.gov.hk/eng/2026/10/20261028/20261028_173933_220.html).
